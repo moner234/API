@@ -1,0 +1,67 @@
+// constants/theme.ts
+// ═══════════════════════════════════════════════════════
+// DESIGN SYSTEM — one file to rule all visual tokens.
+// Change a value here → updates everywhere instantly.
+// ═══════════════════════════════════════════════════════
+
+export const Colors = {
+  // Canvas
+  bg: "#090909",
+  bgCard: "rgba(255,255,255,0.04)",
+
+  // Glass surfaces
+  glass: "rgba(255,255,255,0.05)",
+  glassInput: "rgba(255,255,255,0.07)",
+
+  // Brand orange
+  orange: "#FF6B2B",
+  orangeLight: "#FF8C55",
+  orangePale: "rgba(255,107,43,0.10)",
+  orangeGlow: "rgba(255,107,43,0.18)",
+
+  // Borders
+  border: "rgba(255,255,255,0.08)",
+  borderOrange: "rgba(255,107,43,0.50)",
+  borderError: "rgba(255,80,80,0.65)",
+
+  // Text
+  textPrimary: "#EDE8E1",
+  textSecondary: "#6E6560",
+  textError: "#FF4F4F",
+  textOrange: "#FF6B2B",
+
+  white: "#FFFFFF",
+  black: "#000000",
+} as const;
+
+export const Fonts = {
+  // Swap "Georgia" with "Playfair Display" after adding via expo-font
+  display: "Georgia",
+  // Swap "System" with "DM Sans" for a refined body typeface
+  body: "System",
+} as const;
+
+export const Spacing = {
+  xs: 4, sm: 8, md: 16, lg: 24, xl: 36, xxl: 52,
+} as const;
+
+export const Radii = {
+  xs: 6, sm: 10, md: 14, lg: 20, xl: 28, full: 9999,
+} as const;
+
+export const Shadow = {
+  card: {
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 16 },
+    shadowOpacity: 0.55,
+    shadowRadius: 32,
+    elevation: 14,
+  },
+  orange: {
+    shadowColor: "#FF6B2B",
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.30,
+    shadowRadius: 20,
+    elevation: 8,
+  },
+} as const;

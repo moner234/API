@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Character Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <header>
+        <div class="header-content">
+            <h1>🌌 Rick and Morty Character Explorer</h1>
+            <p>Discover all characters from the multiverse!</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="controls">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search characters...">
+                <button id="searchBtn">🔍 Search</button>
+            </div>
+            
+            <div class="filter-container">
+                <select id="statusFilter">
+                    <option value="">All Status</option>
+                    <option value="Alive">Alive</option>
+                    <option value="Dead">Dead</option>
+                    <option value="unknown">Unknown</option>
+                </select>
+                
+                <select id="speciesFilter">
+                    <option value="">All Species</option>
+                    <option value="Human">Human</option>
+                    <option value="Alien">Alien</option>
+                    <option value="Robot">Robot</option>
+                    <option value="Mytholog">Mythological</option>
+                    <option value="Animal">Animal</option>
+                    <option value="Cronenberg">Cronenberg</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="info-bar">
+            <span id="resultCount">Loading...</span>
+        </section>
+
+        <div id="loadingSpinner" class="spinner-container">
+            <div class="spinner"></div>
+            <p>Loading characters from the multiverse...</p>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <p>⚠️ Oops! Something went wrong. Please try again later.</p>
+            <button id="retryBtn">Retry</button>
+        </div>
+
+        <section id="characterGrid" class="character-grid">
+            <!-- Characters will be dynamically inserted here -->
+        </section>
+
+        <section class="pagination">
+            <button id="prevBtn" disabled>← Previous</button>
+            <span id="pageInfo">Page 1</span>
+            <button id="nextBtn" disabled>Next →</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>🚀 Powered by Rick and Morty API | Created for Educational Purpose</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
